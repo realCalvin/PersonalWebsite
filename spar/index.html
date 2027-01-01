@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spar with Claude</title><meta name="description" content="A free Claude skill that runs a tough practice interview, 20 common questions and a 5-story prep sheet.">
+<meta property="og:title" content="Spar with Claude"><meta property="og:description" content="A free Claude skill that runs a tough practice interview, 20 common questions and a 5-story prep sheet."><meta property="og:image" content="https://lycalvin.com/spar/1.jpg"><meta property="og:url" content="https://lycalvin.com/spar/"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="/guides/style.css">
+<style>:root{--bg:#f2e3bf;--ink:#211a17;--ac:#b8281a;--card:#fbf4e0;--ln:#211a17;--hf:Inter;--on:#fff;--r:0px;color-scheme:light}</style></head>
+<body class="Inter caps"><main>
+<header><h1>Spar with Claude</h1><p class="sub">The finished interviewer, 20 questions and your 5-story sheet.</p></header>
+<div class="strip" tabindex="0" role="region" aria-label="The slides, swipe to read"><img src="1.jpg" width="864" height="1080" alt="Slide 1 of 9"><img src="2.jpg" width="864" height="1080" alt="Slide 2 of 9"><img src="3.jpg" width="864" height="1080" alt="Slide 3 of 9" loading="lazy"><img src="4.jpg" width="864" height="1080" alt="Slide 4 of 9" loading="lazy"><img src="5.jpg" width="864" height="1080" alt="Slide 5 of 9" loading="lazy"><img src="6.jpg" width="864" height="1080" alt="Slide 6 of 9" loading="lazy"><img src="7.jpg" width="864" height="1080" alt="Slide 7 of 9" loading="lazy"><img src="8.jpg" width="864" height="1080" alt="Slide 8 of 9" loading="lazy"><img src="9.jpg" width="864" height="1080" alt="Slide 9 of 9" loading="lazy"></div>
+<div class="nav"><button data-go="-1" aria-label="Previous slide">←</button><span aria-live="polite">1 / 9</span><button data-go="1" aria-label="Next slide">→</button></div>
+<section><h2>The interviewer</h2><a class="dl" href="mock-interviewer.zip" download><span><b>mock-interviewer</b><small>One question at a time. It pushes on the weak part twice, then scores you.</small></span><i>Save zip<small>1 KB</small></i></a>
+<ol><li>Save the zip. Don’t unzip it.</li><li>In Claude, open <b>Settings → Capabilities</b> and switch on <b>Code execution and file creation</b>. (Newer menus call it “Create and edit files”.)</li><li>Go to <a href="https://claude.ai/plugins">Plugins</a> → Add → Upload plugin. If your sidebar says Customize, it’s Customize → Skills → + → Create skill → Upload a skill.</li></ol>
+<p>Use <a href="https://code.claude.com/docs/en/overview">Claude Code</a>? Unzip it and put the folder in <b>~/.claude/skills</b> instead.</p>
+<div class="box"><div class="bar"><b>Ring the bell</b><span><button data-copy>Copy</button></span></div><pre>Mock interview me. The job post is below. It’s the [phone screen / final round] and I have 20 minutes.</pre></div>
+<p>Say “time out” when you want help. Then do it again out loud: voice mode is on every plan, including free.</p></section>
+<section><h2>Your 5 stories</h2><p>Pick real ones. Small and true beats big and vague.</p>
+<div class="box mono"><div class="bar"><b>my-5-stories.txt</b><span><button data-save="my-5-stories.txt">Save</button><button data-copy>Copy</button></span></div><pre>MY 5 STORIES
+One page. Words, not sentences. Say them out loud.
+
+1. A MESS I FIXED
+2. A FIGHT
+3. A FAIL
+4. A DEADLINE
+5. A WIN
+
+Copy this under each one:
+  What was wrong:
+  My job in it:
+  What I did (start with &quot;I&quot;):
+  What changed (a real number, or what someone said):
+  What I'd do differently:
+  The question I'm scared they'll ask:
+
+Aim for about 2 minutes each, out loud.
+</pre></div></section>
+<section><h2>The 20 questions</h2><p>Grouped by the story that fits. Cover the heading and guess.</p>
+<p><b>About you</b></p><ol><li>Tell me about yourself.</li><li>Why this job?</li><li>Why are you leaving, or why did you leave?</li><li>What would your last manager say you need to work on?</li></ol>
+<p><b>A mess you fixed</b></p><ol><li>Tell me about the hardest problem you’ve solved.</li><li>Tell me about a time something broke and it was on you to fix it.</li><li>Tell me about a time you didn’t have all the information.</li></ol>
+<p><b>A fight</b></p><ol><li>Tell me about a time you disagreed with your manager.</li><li>Tell me about someone who was hard to work with.</li><li>Tell me about a time you said no.</li></ol>
+<p><b>A fail</b></p><ol><li>Tell me about a mistake you made.</li><li>Tell me about a goal you missed.</li><li>What’s the toughest feedback you’ve been given?</li></ol>
+<p><b>A deadline</b></p><ol><li>Tell me about a time you had too much to do.</li><li>Tell me about a time you had to cut something to ship.</li><li>Tell me about a time you learned something fast.</li></ol>
+<p><b>A win</b></p><ol><li>What are you most proud of?</li><li>Tell me about a time you did more than you were asked to.</li><li>Tell me about a time you changed someone’s mind.</li><li>Tell me about a time you made something simpler.</li></ol></section>
+<section><h2>No setup version</h2><div class="box"><div class="bar"><b>Paste this</b><span><button data-copy>Copy</button></span></div><pre>Be my interviewer for the job below. Ask one question, then wait. Don’t help me and don’t tell me it was great. Ask about the weakest part of my answer twice before you move on. After 5 questions, score each answer from 1 to 5, quote my weakest sentence, and show me a 5 using only what I told you.</pre></div></section>
+<section><h2>Only for practice</h2><p>Don’t use it during the real interview. Most places don’t allow it, and reading off a screen shows.</p></section>
+<section><h2>Where this comes from</h2><ul class="links"><li><a href="https://www.aboutamazon.com/news/workplace/amazon-interview-best-tips">Amazon: how to answer with STAR, and why to say “I”</a></li><li><a href="https://www.aboutamazon.com/news/workplace/amazon-interview-guide">Amazon: keep each answer to 2 or 3 minutes</a></li><li><a href="https://support.claude.com/en/articles/11101966-use-voice-mode">Claude: using voice mode</a></li></ul></section>
+<footer><p>Made by Calvin. Follow for more:</p><div class="soc"><a href="https://www.instagram.com/tech.withcalvin/"><small>Instagram</small><b>@tech.withcalvin</b></a><a href="https://www.tiktok.com/@techwithcalvin"><small>TikTok</small><b>@techwithcalvin</b></a></div><p>Not an official Anthropic page.</p></footer>
+</main><script src="/guides/page.js"></script></body></html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tailor your resume</title><meta name="description" content="A free Claude skill that tailors your resume using only things you’ve really done, a fact file and a job tracker.">
+<meta property="og:title" content="Tailor your resume"><meta property="og:description" content="A free Claude skill that tailors your resume using only things you’ve really done, a fact file and a job tracker."><meta property="og:image" content="https://lycalvin.com/tailor/1.jpg"><meta property="og:url" content="https://lycalvin.com/tailor/"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="/guides/style.css">
+<style>:root{--bg:#dfe6f3;--ink:#1d2a4d;--ac:#a62c2c;--card:#fbf7ea;--ln:#1d2a4d;--hf:Instr;--on:#fff;--r:14px;color-scheme:light}</style></head>
+<body class="Instr"><main>
+<header><h1>Tailor your resume</h1><p class="sub">The finished skill, the fact file and a sheet to track every job. No made-up skills.</p></header>
+<div class="strip" tabindex="0" role="region" aria-label="The slides, swipe to read"><img src="1.jpg" width="864" height="1080" alt="Slide 1 of 9"><img src="2.jpg" width="864" height="1080" alt="Slide 2 of 9"><img src="3.jpg" width="864" height="1080" alt="Slide 3 of 9" loading="lazy"><img src="4.jpg" width="864" height="1080" alt="Slide 4 of 9" loading="lazy"><img src="5.jpg" width="864" height="1080" alt="Slide 5 of 9" loading="lazy"><img src="6.jpg" width="864" height="1080" alt="Slide 6 of 9" loading="lazy"><img src="7.jpg" width="864" height="1080" alt="Slide 7 of 9" loading="lazy"><img src="8.jpg" width="864" height="1080" alt="Slide 8 of 9" loading="lazy"><img src="9.jpg" width="864" height="1080" alt="Slide 9 of 9" loading="lazy"></div>
+<div class="nav"><button data-go="-1" aria-label="Previous slide">←</button><span aria-live="polite">1 / 9</span><button data-go="1" aria-label="Next slide">→</button></div>
+<section><h2>1. Fill in the fact file</h2><p>Do this once. It takes a while, and then every application is quick. Put in the small stuff too.</p>
+<div class="box mono"><div class="bar"><b>my-fact-file.txt</b><span><button data-save="my-fact-file.txt">Save</button><button data-copy>Copy</button></span></div><pre># MY FACT FILE
+Everything I've done. Only Claude sees this. Messy is fine.
+
+## Jobs (copy this part for each one)
+Title, company, dates:
+What the team did:
+What I did, in normal words:
+What changed because of it (real numbers only):
+Tools I used myself:
+Tools I only sat near:
+Who I worked with:
+
+## Projects
+Name and link:
+What it does:
+My part:
+Did anyone use it?
+
+## School and certificates
+
+## Things I can prove
+- [A number]: [where it comes from]
+
+## Things I can't say
+- [Private work, client names, anything under an NDA]
+
+## Yes/no questions forms ask
+Allowed to work in this country:
+Need a visa sponsor:
+Years with [main tool]:
+Would move for a job:
+Earliest start:
+</pre></div></section>
+<section><h2>2. Add the skill</h2><a class="dl" href="resume-tailor.zip" download><span><b>resume-tailor</b><small>Matches the job to your fact file, asks about the gaps and never fills one in by itself.</small></span><i>Save zip<small>1 KB</small></i></a>
+<ol><li>Save the zip. Don’t unzip it.</li><li>In Claude, open <b>Settings → Capabilities</b> and switch on <b>Code execution and file creation</b>. (Newer menus call it “Create and edit files”.)</li><li>Go to <a href="https://claude.ai/plugins">Plugins</a> → Add → Upload plugin. If your sidebar says Customize, it’s Customize → Skills → + → Create skill → Upload a skill.</li></ol>
+<p>Use <a href="https://code.claude.com/docs/en/overview">Claude Code</a>? Unzip it and put the folder in <b>~/.claude/skills</b> instead.</p>
+<div class="box"><div class="bar"><b>Then say this</b><span><button data-copy>Copy</button></span></div><pre>Tailor my resume to this job. Here’s my fact file and the job post. Show me the gaps before you write anything.</pre></div></section>
+<section><h2>3. Check it like they would</h2><p>In a new chat, so it doesn’t go easy on its own work.</p>
+<div class="box"><div class="bar"><b>The hiring manager</b><span><button data-copy>Copy</button></span></div><pre>You’re the hiring manager for this job. 200 of these came in. Which lines do you not believe, and what would you ask me about? Job post and resume below.</pre></div>
+<p>If you can’t talk about a line for two minutes, take it out.</p></section>
+<section><h2>4. Keep track</h2><p>Save it and open it in Google Sheets, Excel or Numbers. Write down which version you sent, because they’ll ask about it a month later.</p>
+<div class="box mono"><div class="bar"><b>job-tracker.csv</b><span><button data-save="job-tracker.csv">Save</button><button data-copy>Copy</button></span></div><pre>Company,Role,Link,Date applied,Resume version,Must-haves I met,Gaps,Yes/no questions checked,Person I know there,Status,Next step,Follow up on
+Example Co,Backend engineer,https://example.com,2027-01-04,v2-backend,5 of 6,Kubernetes,yes,,Applied,Wait,2027-01-14
+</pre></div></section>
+<section><h2>About that 75%</h2><p>You’ve probably heard that software throws out 75% of resumes. Nobody has shown a real study behind it. It traces back to a 2012 sales pitch from a company that sold resume help.</p>
+<p>Yes/no questions on the form are different. Those can rule you out straight away, so read them twice and answer honestly.</p>
+<ul class="links"><li><a href="https://theconversation.com/what-everyone-gets-wrong-about-the-modern-job-search-and-what-actually-works-285582">The Conversation: what people get wrong about job searching</a></li></ul></section>
+<section><h2>Before you paste it in</h2><p>Take out your home address and phone number first. Claude doesn’t need them. Leave out anything your old job would mind you sharing.</p></section>
+<footer><p>Made by Calvin. Follow for more:</p><div class="soc"><a href="https://www.instagram.com/tech.withcalvin/"><small>Instagram</small><b>@tech.withcalvin</b></a><a href="https://www.tiktok.com/@techwithcalvin"><small>TikTok</small><b>@techwithcalvin</b></a></div><p>Not an official Anthropic page.</p></footer>
+</main><script src="/guides/page.js"></script></body></html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Make Claude sound like you</title><meta name="description" content="A free my-voice skill for Claude to fill in once and reuse, with before and after examples.">
+<meta property="og:title" content="Make Claude sound like you"><meta property="og:description" content="A free my-voice skill for Claude to fill in once and reuse, with before and after examples."><meta property="og:image" content="https://lycalvin.com/human/1.jpg"><meta property="og:url" content="https://lycalvin.com/human/"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="/guides/style.css">
+<style>:root{--bg:#f4d3d8;--ink:#1b1b1d;--ac:#b3201f;--card:#fffdf7;--ln:#1b1b1d;--hf:Inter;--on:#fff;--r:0px;color-scheme:light}</style></head>
+<body class="Inter"><main>
+<header><h1>Make Claude sound like you</h1><p class="sub">A skill you fill in once, and five before and afters.</p></header>
+<div class="strip" tabindex="0" role="region" aria-label="The slides, swipe to read"><img src="1.jpg" width="864" height="1080" alt="Slide 1 of 9"><img src="2.jpg" width="864" height="1080" alt="Slide 2 of 9"><img src="3.jpg" width="864" height="1080" alt="Slide 3 of 9" loading="lazy"><img src="4.jpg" width="864" height="1080" alt="Slide 4 of 9" loading="lazy"><img src="5.jpg" width="864" height="1080" alt="Slide 5 of 9" loading="lazy"><img src="6.jpg" width="864" height="1080" alt="Slide 6 of 9" loading="lazy"><img src="7.jpg" width="864" height="1080" alt="Slide 7 of 9" loading="lazy"><img src="8.jpg" width="864" height="1080" alt="Slide 8 of 9" loading="lazy"><img src="9.jpg" width="864" height="1080" alt="Slide 9 of 9" loading="lazy"></div>
+<div class="nav"><button data-go="-1" aria-label="Previous slide">←</button><span aria-live="polite">1 / 9</span><button data-go="1" aria-label="Next slide">→</button></div>
+<section><h2>1. Find out how you write</h2><p>Paste in three real things. A text, an email and a post is a good mix. Take out names and anything private.</p>
+<div class="box"><div class="bar"><b>Let Claude do the spotting</b><span><button data-copy>Copy</button></span></div><pre>Here are 3 things I wrote. List my habits: how long my sentences are, how I start, how I end, how I joke, words I repeat, what I never do. Quote me for each one. Don’t write anything yet.
+
+1. [paste]
+2. [paste]
+3. [paste]</pre></div>
+<p>Fix what it got wrong. Nobody knows this better than you.</p></section>
+<section><h2>2. Fill in the skill</h2><a class="dl" href="my-voice.zip" download><span><b>my-voice</b><small>Your habits, your words, your ban list. Fill in the brackets first.</small></span><i>Save zip<small>1 KB</small></i></a>
+<ol><li>Unzip it and open <b>SKILL.md</b> in a text editor.</li><li>Paste in the habits and your three examples. Change the ban list to words you’d never say.</li><li>Zip the <b>folder</b> again and upload it.</li></ol>
+<p>On your phone? Ask Claude to fill it in and give you the finished file.</p>
+<div class="box"><div class="bar"><b>Then say this</b><span><button data-copy>Copy</button></span></div><pre>Write this post in my voice. The real detail is: [the thing that happened].</pre></div></section>
+<section><h2>How to upload it</h2><ol><li>In Claude, open <b>Settings → Capabilities</b> and switch on <b>Code execution and file creation</b>. (Newer menus call it “Create and edit files”.)</li><li>Go to <a href="https://claude.ai/plugins">Plugins</a> → Add → Upload plugin. If your sidebar says Customize, it’s Customize → Skills → + → Create skill → Upload a skill.</li></ol>
+<p>Use <a href="https://code.claude.com/docs/en/overview">Claude Code</a>? Unzip it and put the folder in <b>~/.claude/skills</b> instead.</p></section>
+<section><h2>Before and after</h2><div class="ba"><p><b>Before</b>I’m thrilled to announce that I’ve joined Acme as a Product Designer!</p><p><b>After</b>I started at Acme on Monday. I’m designing the bit where you cancel, so wish me luck.</p><p class="why">Thrilled is what everyone says. One true detail does more.</p></div><div class="ba"><p><b>Before</b>It’s not just a coffee shop. It’s a community.</p><p><b>After</b>They know my order and my dog’s name. They don’t know mine.</p><p class="why">Cut the half nobody argued with, then prove the other half.</p></div><div class="ba"><p><b>Before</b>Our new app is fast, simple, and powerful.</p><p><b>After</b>It opens before you’ve finished pressing the button.</p><p class="why">Kept one of the three and showed it.</p></div><div class="ba"><p><b>Before</b>Hope this email finds you well! I wanted to reach out regarding the invoice.</p><p><b>After</b>Hi Dana, the March invoice is two weeks late. Can you pay it by Friday?</p><p class="why">Say the thing. It’s kinder than it feels.</p></div><div class="ba"><p><b>Before</b>The result? A game changer for busy parents.</p><p><b>After</b>We get out of the house about ten minutes earlier now.</p><p class="why">Don’t ask yourself a question. Say what changed.</p></div>
+<p>The people in these are made up. Yours should be real.</p></section>
+<section><h2>Talk first</h2><div class="box"><div class="bar"><b>Ramble, then paste</b><span><button data-copy>Copy</button></span></div><pre>Clean up this transcript. Keep my words and the order I said them in. Take out the ums and the repeats. Add nothing.
+
+[paste what you said]</pre></div></section>
+<section><h2>Catch the rest</h2><p><a href="https://github.com/blader/humanizer">humanizer</a> <a class="st" href="https://github.com/blader/humanizer" aria-label="86.3 thousand stars on GitHub">★ 86.3k</a> checks for patterns from Wikipedia’s list. It doesn’t promise to fool an AI detector, and I don’t either. If school or work has rules about AI, follow those. Needs Node.</p>
+<div class="box mono"><div class="bar"><b>Terminal</b><span><button data-copy>Copy</button></span></div><pre>npx skills add blader/humanizer</pre></div>
+<p>Other people made this, not me. Have a look through it before you install it. Stars are from GitHub, counted January 1, 2027. They tell you a lot of people like something, not that it’s safe.</p></section>
+<section><h2>Where this comes from</h2><ul class="links"><li><a href="https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing">Wikipedia: signs of AI writing</a></li></ul></section>
+<footer><p>Made by Calvin. Follow for more:</p><div class="soc"><a href="https://www.instagram.com/tech.withcalvin/"><small>Instagram</small><b>@tech.withcalvin</b></a><a href="https://www.tiktok.com/@techwithcalvin"><small>TikTok</small><b>@techwithcalvin</b></a></div><p>Not an official Anthropic page.</p></footer>
+</main><script src="/guides/page.js"></script></body></html>
