@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Crayon kit</title>
+<style>body{margin:0;background:#f0e4c6;color:#2b2a33;font:17px/1.5 system-ui,sans-serif;text-align:center}canvas{display:block;width:min(100%,560px);margin:0 auto 16px}button{font:600 17px system-ui,sans-serif;min-height:48px;padding:0 20px;border:3px solid #2b2a33;border-radius:12px;background:#f6b91c;color:#2b2a33;margin:0 4px 12px}p{margin:0 16px 24px}</style></head>
+<body><canvas width="1080" height="1350" role="img" aria-label="A crayon drawing of a cat outside a house under a rainbow"></canvas>
+<button id="again">Draw it again</button><button id="save">Save picture</button><p>Every line is code. Change the list in this file, or ask Claude to.</p>
+<script src="crayon.js"></script>
+<script>
+// CHANGE ME. x goes right, y goes down, the paper is 1080 by 1350.
+function picture(c){
+  rainbow(c, 540, 760, 430)
+  sun(c, 900, 190, 80)
+  cloud(c, 260, 260, 1)
+  shape(c, rect(-30, 1050, 1140, 330), GRN, {soft: 0, a: -1.25, ol: '#1e6e34'})   // grass
+  house(c, 130, 830, YEL, RED, BLU, 1.3)
+  tree(c, 690, 1090, 1)
+  cat(c, 840, 1210, 1.3)
+  flower(c, 150, 1270, RED, 1.1)
+  flower(c, 330, 1290, PUR, 0.9)
+  flower(c, 560, 1260, PNK, 1.1)
+}
+const cv=document.querySelector('canvas');let n=7;const go=()=>picture(start(cv,n++));go();
+document.getElementById('again').onclick=go;
+document.getElementById('save').onclick=()=>cv.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='crayon.png';document.body.append(a);a.click();a.remove()});
+</script></body></html>

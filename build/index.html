@@ -1,34 +1,37 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Build a Claude skill</title><meta name="description" content="A blank Claude skill template you can download, edit and upload.">
-<meta property="og:title" content="Build a Claude skill"><meta property="og:description" content="A blank Claude skill template you can download, edit and upload."><meta property="og:image" content="https://lycalvin.com/build/1.jpg"><meta property="og:url" content="https://lycalvin.com/build/"><meta name="twitter:card" content="summary_large_image">
+<title>Build a Claude skill</title><meta name="description" content="5 finished Claude skills you can upload today, and a blank one to make your own.">
+<meta property="og:title" content="Build a Claude skill"><meta property="og:description" content="5 finished Claude skills you can upload today, and a blank one to make your own."><meta property="og:image" content="https://lycalvin.com/build/1.jpg"><meta property="og:url" content="https://lycalvin.com/build/"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:,"><link rel="stylesheet" href="/guides/style.css">
 <style>:root{--bg:#ffffff;--ink:#111111;--ac:#111111;--card:#ffffff;--ln:#111111;--hf:Inter;--on:#fff;--r:0px;color-scheme:light}</style></head>
 <body class="Inter caps"><main>
-<header><h1>Build a Claude skill</h1><p class="sub">One folder, one text file, no code. Some assembly required.</p></header>
+<header><h1>Build a Claude skill</h1><p class="sub">5 finished ones to upload today, and a blank one for yours.</p></header>
 <div class="strip" tabindex="0" role="region" aria-label="The slides, swipe to read"><img src="1.jpg" width="864" height="1080" alt="Slide 1 of 9"><img src="2.jpg" width="864" height="1080" alt="Slide 2 of 9"><img src="3.jpg" width="864" height="1080" alt="Slide 3 of 9" loading="lazy"><img src="4.jpg" width="864" height="1080" alt="Slide 4 of 9" loading="lazy"><img src="5.jpg" width="864" height="1080" alt="Slide 5 of 9" loading="lazy"><img src="6.jpg" width="864" height="1080" alt="Slide 6 of 9" loading="lazy"><img src="7.jpg" width="864" height="1080" alt="Slide 7 of 9" loading="lazy"><img src="8.jpg" width="864" height="1080" alt="Slide 8 of 9" loading="lazy"><img src="9.jpg" width="864" height="1080" alt="Slide 9 of 9" loading="lazy"></div>
 <div class="nav"><button data-go="-1" aria-label="Previous slide">←</button><span aria-live="polite">1 / 9</span><button data-go="1" aria-label="Next slide">→</button></div>
-<section><h2>The blank skill</h2><a class="dl" href="friday-update.zip" download><span><b>friday-update</b><small>A weekly update skill with gaps for you to fill in.</small></span><i>Save zip<small>1 KB</small></i></a>
+<section><h2>5 finished skills</h2><a class="dl" href="friday-update.zip" download><span><b>friday-update</b><small>Your week in under 120 words, for your manager.</small></span><i>Save zip<small>1 KB</small></i></a><a class="dl" href="meeting-notes.zip" download><span><b>meeting-notes</b><small>A messy transcript in. Who does what by when out.</small></span><i>Save zip<small>1 KB</small></i></a><a class="dl" href="hard-email.zip" download><span><b>hard-email</b><small>The message you’ve been putting off.</small></span><i>Save zip<small>1 KB</small></i></a><a class="dl" href="explain-simply.zip" download><span><b>explain-simply</b><small>Any hard idea, explained with one everyday thing.</small></span><i>Save zip<small>1 KB</small></i></a><a class="dl" href="dinner-from-fridge.zip" download><span><b>dinner-from-fridge</b><small>What to cook with what you already have.</small></span><i>Save zip<small>1 KB</small></i></a>
+<p>Don’t unzip them. In Claude, go to <a href="https://claude.ai/plugins">Plugins</a> → Add → Upload plugin. If your sidebar says Customize, it’s Customize → Skills → + → Create skill → Upload a skill. Code execution has to be on first, in Settings → Capabilities.</p>
+<p>Then just ask, without saying the skill’s name.</p>
+<div class="box"><div class="bar"><b>Try one</b><span><button data-copy>Copy</button></span></div><pre>I need to tell my landlord the heating has been broken for two weeks. I don’t know how to say it.</pre></div></section>
+<section><h2>The blank skill</h2><a class="dl" href="blank-skill.zip" download><span><b>blank-skill</b><small>Gaps for you to fill in.</small></span><i>Save zip<small>1 KB</small></i></a>
 <p>Here’s what’s inside. Change it to the thing you keep explaining to Claude.</p>
 <div class="box mono"><div class="bar"><b>SKILL.md</b><span><button data-save="SKILL.md">Save</button><button data-copy>Copy</button></span></div><pre>---
-name: friday-update
-description: Writes my weekly work update. Use when I ask for my Friday update, weekly update, or a summary of my week for my manager.
+name: my-skill
+description: [What it does]. Use when I ask for [words you'd really say] or [another way you'd say it].
 ---
 
 # Steps
-1. Ask for anything missing: what got done, what's stuck, what's next
+1. Ask for anything missing: [what it always needs to know]
 2. Write it like the good example
-3. Keep it under 120 words
+3. Keep it under [how long]
 
 # Good example
-[Paste an update you loved]
+[Paste one you loved]
 
 # Bad example
 [Paste one you hated, and say why]
 
 # Never
 - Guess a number. Ask me for it
-- Make a small thing sound big
 - [A mistake it keeps making]
 </pre></div></section>
 <section><h2>Put it together</h2><ol><li>Unzip it. Open <b>SKILL.md</b> in any text editor.</li><li>Change the <b>name</b>, and rename the folder to match it exactly. Lowercase, with dashes.</li><li>Write the <b>description</b> using words you’d really say. It’s how Claude knows when to open it.</li><li>Paste in one example you loved and one you hated. They do more than rules.</li><li>Zip the <b>folder</b>, not just the file.</li><li>In Claude, go to <a href="https://claude.ai/plugins">Plugins</a> → Add → Upload plugin. If your sidebar says Customize, it’s Customize → Skills → + → Create skill → Upload a skill.</li></ol>

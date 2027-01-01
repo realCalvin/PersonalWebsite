@@ -1,23 +1,31 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Make a game with Claude</title><meta name="description" content="Free Claude skills for making games, the commands to install them and a first prompt.">
-<meta property="og:title" content="Make a game with Claude"><meta property="og:description" content="Free Claude skills for making games, the commands to install them and a first prompt."><meta property="og:image" content="https://lycalvin.com/player/1.jpg"><meta property="og:url" content="https://lycalvin.com/player/"><meta name="twitter:card" content="summary_large_image">
+<title>Make a game with Claude</title><meta name="description" content="A tiny cat game made with Claude to play and remix, plus free game skills and the commands to install them.">
+<meta property="og:title" content="Make a game with Claude"><meta property="og:description" content="A tiny cat game made with Claude to play and remix, plus free game skills and the commands to install them."><meta property="og:image" content="https://lycalvin.com/player/1.jpg"><meta property="og:url" content="https://lycalvin.com/player/"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:,"><link rel="stylesheet" href="/guides/style.css">
 <style>:root{--bg:#bfe6f7;--ink:#1b2140;--ac:#a8481f;--card:#f4fbff;--ln:#1b2140;--hf:Press;--on:#fff;--r:0px;color-scheme:light}</style></head>
 <body class="Press"><main>
-<header><h1>Make a game with Claude</h1><p class="sub">Start with one button. Everything else can wait.</p></header>
+<header><h1>Make a game with Claude</h1><p class="sub">Play this one, take it apart, then make it about your cat.</p></header>
 <div class="strip" tabindex="0" role="region" aria-label="The slides, swipe to read"><img src="1.jpg" width="864" height="1080" alt="Slide 1 of 10"><img src="2.jpg" width="864" height="1080" alt="Slide 2 of 10"><img src="3.jpg" width="864" height="1080" alt="Slide 3 of 10" loading="lazy"><img src="4.jpg" width="864" height="1080" alt="Slide 4 of 10" loading="lazy"><img src="5.jpg" width="864" height="1080" alt="Slide 5 of 10" loading="lazy"><img src="6.jpg" width="864" height="1080" alt="Slide 6 of 10" loading="lazy"><img src="7.jpg" width="864" height="1080" alt="Slide 7 of 10" loading="lazy"><img src="8.jpg" width="864" height="1080" alt="Slide 8 of 10" loading="lazy"><img src="9.jpg" width="864" height="1080" alt="Slide 9 of 10" loading="lazy"><img src="10.jpg" width="864" height="1080" alt="Slide 10 of 10" loading="lazy"></div>
 <div class="nav"><button data-go="-1" aria-label="Previous slide">←</button><span aria-live="polite">1 / 10</span><button data-go="1" aria-label="Next slide">→</button></div>
-<section><h2>Level 1: start here</h2><p>You need <a href="https://code.claude.com/docs/en/overview">Claude Code</a> and <a href="https://nodejs.org">Node</a>. Open a terminal in an empty folder and run this. It’s 82 game skills in one go.</p>
+<section><h2>The cat game</h2><a class="dl go" href="play/"><span><b>Play Cat vs Boba</b><small>One button. Tap to jump. It gets faster.</small></span><i>Play</i></a>
+<a class="dl" href="cat-game.zip" download><span><b>cat-game</b><small>The whole game is one file. The remix prompts are inside too.</small></span><i>Save zip<small>4 KB</small></i></a>
+<p>Give <b>index.html</b> to Claude with one of these. One change at a time, and play it after each one.</p>
+<div class="box"><div class="bar"><b>Make it yours</b><span><button data-copy>Copy</button></span></div><pre>Swap the cat for my dog. He’s brown with floppy ears. Keep the sprites the same size.</pre></div>
+<div class="box"><div class="bar"><b>Make it personal</b><span><button data-copy>Copy</button></span></div><pre>Make the cups something I’m avoiding in real life: my inbox.</pre></div>
+<div class="box"><div class="bar"><b>Make it harder</b><span><button data-copy>Copy</button></span></div><pre>Add a second jump in the air, then play it and fix what feels unfair.</pre></div>
+<div class="box"><div class="bar"><b>Make it loud</b><span><button data-copy>Copy</button></span></div><pre>Add one sound for jumping and one for losing. Make them with code, no files.</pre></div>
+<div class="box"><div class="bar"><b>Make it greedy</b><span><button data-copy>Copy</button></span></div><pre>Add a coin over some cups that’s worth 5.</pre></div></section>
+<section><h2>Level 1: start here</h2><p>You need <a href="https://code.claude.com/docs/en/overview">Claude Code</a> and <a href="https://nodejs.org">Node</a>. Open a terminal in an empty folder and run this. It’s 82 game skills in one go. <a class="st" href="https://github.com/gamedev-skills/awesome-gamedev-agent-skills" aria-label="19.8 thousand stars on GitHub">★ 19.8k</a></p>
 <div class="box mono"><div class="bar"><b>Terminal</b><span><button data-copy>Copy</button></span></div><pre>npx skills add gamedev-skills/awesome-gamedev-agent-skills</pre></div>
 <div class="box"><div class="bar"><b>Your first prompt</b><span><button data-copy>Copy</button></span></div><pre>Make me a browser game about my cat. One button to jump. It gets faster. Then play it yourself and fix what feels bad.</pre></div></section>
 <section><h2>Level 2: pick one</h2><p>Not all of them. Finish a tiny game first.</p>
-<p><b>3D in the browser.</b> <a href="https://github.com/majidmanzarpour/threejs-game-skills">threejs-game-skills</a></p>
+<p><b>3D in the browser.</b> <a href="https://github.com/majidmanzarpour/threejs-game-skills">threejs-game-skills</a> <a class="st" href="https://github.com/majidmanzarpour/threejs-game-skills" aria-label="4.1 thousand stars on GitHub">★ 4.1k</a></p>
 <div class="box mono"><div class="bar"><b>Terminal</b><span><button data-copy>Copy</button></span></div><pre>npx skills add majidmanzarpour/threejs-game-skills --skill '*' -a claude-code -g -y</pre></div>
-<p><b>Godot.</b> Claude opens it, runs your game and reads the errors. Install Godot first. <a href="https://github.com/Coding-Solo/godot-mcp">godot-mcp</a></p>
+<p><b>Godot.</b> Claude opens it, runs your game and reads the errors. Install Godot first. <a href="https://github.com/Coding-Solo/godot-mcp">godot-mcp</a> <a class="st" href="https://github.com/Coding-Solo/godot-mcp" aria-label="7.4 thousand stars on GitHub">★ 7.4k</a></p>
 <div class="box mono"><div class="bar"><b>Terminal</b><span><button data-copy>Copy</button></span></div><pre>claude mcp add godot -- npx @coding-solo/godot-mcp</pre></div>
-<p><b>A whole pretend studio.</b> 49 agents, which is a lot. <a href="https://github.com/Donchitos/Claude-Code-Game-Studios">Claude-Code-Game-Studios</a></p>
+<p><b>A whole pretend studio.</b> 49 agents, which is a lot. <a href="https://github.com/Donchitos/Claude-Code-Game-Studios">Claude-Code-Game-Studios</a> <a class="st" href="https://github.com/Donchitos/Claude-Code-Game-Studios" aria-label="45.3 thousand stars on GitHub">★ 45.3k</a></p>
 <div class="box mono"><div class="bar"><b>Terminal</b><span><button data-copy>Copy</button></span></div><pre>git clone https://github.com/Donchitos/Claude-Code-Game-Studios.git my-game</pre></div></section>
-<section><h2>Before you install</h2><p>Other people made these, not me. Have a look through the code before you install anything, and check their page if a command has changed.</p></section>
+<section><h2>Before you install</h2><p>Other people made these, not me. Have a look through the code before you install anything, and check their page if a command has changed. Stars are from GitHub, counted January 1, 2027. They tell you a lot of people like something, not that it’s safe.</p></section>
 <footer><p>Made by Calvin. More like this at <a href="https://www.instagram.com/tech.withcalvin/">@tech.withcalvin</a></p><p>Not an official Anthropic page.</p></footer>
 </main><script src="/guides/page.js"></script></body></html>

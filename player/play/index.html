@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Cat vs Boba</title>
+<style>html,body{margin:0;height:100%;background:#1b1530;overflow:hidden;touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}body{display:grid;place-items:center}canvas{image-rendering:pixelated;max-width:100vw;max-height:100dvh;display:block;outline:0}</style></head>
+<body><canvas width="180" height="240" tabindex="0" role="img" aria-label="Cat vs Boba. Tap or press space to jump over the boba cups."></canvas>
+<script>
+// ---------- CHANGE ME ----------
+const GAME = {
+  title: 'CAT VS BOBA',
+  lose: 'SPILLED IT',
+  startSpeed: 75,     // how fast it starts
+  speedUp: 2.5,       // how much faster after every cup
+  topSpeed: 190,
+  jump: 205,          // how high the cat jumps
+  gravity: 560,       // how fast it falls
+}
+// Every letter is one colored pixel. Dots are see-through. Draw your own pet.
+const COLORS = {k:'#1b1530',w:'#fff6e4',o:'#f28a2e',O:'#c75a1a',p:'#f58fb0',b:'#5b3a2a',B:'#8a5a3c',t:'#e8bd86',T:'#cf9657',r:'#e43b44',R:'#9c1f3a',g:'#3fa34d',G:'#25683f',l:'#8fd14f',y:'#ffd23f',Y:'#e09a1a',c:'#5fd0e8',C:'#2a7fb8',v:'#7a4fc4',V:'#4a2f86',s:'#a9a9bd',S:'#6b6b85',x:'#2f2850'}
+const CAT = ['..........kk.....kk.',
+  '..........kok...kok.',
+  '..........kookkkook.',
+  'kkk......kooOoOoOook',
+  'kook.....kookoookook',
+  '.kok.....kookoookook',
+  '.kokkkkkkkpoowkwoopk',
+  '.koooOooOokoowwwook.',
+  '..kooOooOookkkkkkk..',
+  '..kooooooooooook....',
+  '..koowwwwwwoooOk....',
+  '..kokkkokkkokkok....',
+  '..kok.kok.kokkok....',
+  '..kok.kok.kokkok....',
+  '..kkk.kkk.kkkkkk....']
+const CAT_JUMP = ['..........kk.....kk.',
+  'kk........kok...kok.',
+  'kokk......kookkkook.',
+  '.kook....kooOoOoOook',
+  '..kok....kookoookook',
+  '..kokkkkkkookoookook',
+  '..koooOookpoowkwoopk',
+  '.kkoooOoookoowwwook.',
+  'kooooooOooookkkkkk..',
+  'kokkoowwwwwooooook..',
+  'kk..kkkkkkkkkkkkok..',
+  '................kk..']
+const CUP = ['......kk....',
+  '.....kcck...',
+  '.....kcck...',
+  '.....kcck...',
+  'kkkkkkcckkkk',
+  'kwwwwwccwwwk',
+  'kkkkkkkkkkkk',
+  '.ktttttttttk',
+  '.ktwtttttttk',
+  '.ktwttttttTk',
+  '.kttttttttTk',
+  '..ktttttTTk.',
+  '..ktktktkTk.',
+  '..kkkkkkkkk.',
+  '..ktkkkkkTk.',
+  '..kkkkkkkkk.',
+  '...kkkkkkk..']
+// ---------- THE GAME ----------
+const cv=document.querySelector('canvas'),g=cv.getContext('2d'),W=180,H=240,FLOOR=196,CX=26
+const fit=()=>{const k=Math.min(innerWidth/W,innerHeight/H);cv.style.width=W*k+'px';cv.style.height=H*k+'px'};addEventListener('resize',fit);fit()
+const box=(x,y,w,h,c)=>{g.fillStyle=COLORS[c]||c;g.fillRect(Math.round(x),Math.round(y),w,h)}
+const draw=(s,x,y)=>s.forEach((r,j)=>[...r].forEach((c,i)=>c!='.'&&box(x+i,y+j,1,1,c)))
+// tiny 3x5 letters, so the whole game is one file
+const L={A:'010101111101101',B:'110101110101110',C:'011100100100011',D:'110101101101110',E:'111100110100111',F:'111100110100100',G:'011100101101011',H:'101101111101101',I:'111010010010111',J:'001001001101010',K:'101101110101101',L:'100100100100111',M:'101111111101101',N:'110101101101101',O:'010101101101010',P:'110101110100100',Q:'010101101110011',R:'110101110101101',S:'011100010001110',T:'111010010010010',U:'101101101101111',V:'101101101101010',W:'101101111111101',X:'101101010101101',Y:'101101010010010',Z:'111001010100111',0:'111101101101111',1:'010110010010111',2:'110001010100111',3:'110001010001110',4:'101101111001001',5:'111100110001110',6:'011100111101111',7:'111001010010010',8:'111101111101111',9:'111101111001110','!':'010010010000010'}
+const say=(t,y,z,c)=>{t=String(t).toUpperCase();let x=Math.round((W-(t.length*4-1)*z)/2);for(const[ox,oy,k]of[[z>1?1:0,1,'k'],[0,0,c]]){let q=x;for(const h of t){[...(L[h]||'')].forEach((b,i)=>b=='1'&&box(q+i%3*z+ox,y+(i/3|0)*z+oy,z,z,k));q+=4*z}}}
+let mode='ready',y,v,cups,speed,score,far=0,over=0,best=0;try{best=+localStorage.catBest||0}catch{}
+const reset=()=>{y=0;v=0;cups=[{x:210}];speed=GAME.startSpeed;score=0}
+reset()
+const press=()=>{if(mode=='play'){if(y==0)v=GAME.jump}else if(mode=='ready'||over>.45){reset();mode='play';v=GAME.jump}}
+addEventListener('pointerdown',e=>{e.preventDefault();press()},{passive:false})
+addEventListener('keydown',e=>{if(!e.repeat&&(e.code=='Space'||e.code=='ArrowUp'||e.code=='Enter')){e.preventDefault();press()}})
+function step(d){
+  if(mode=='over'){over+=d;return}
+  far+=(mode=='play'?speed:30)*d
+  if(mode!='play')return
+  v-=GAME.gravity*d;y=Math.max(0,y+v*d);if(y==0)v=0
+  for(const c of cups){c.x-=speed*d
+    if(!c.done&&c.x+12<CX+3){c.done=1;score++;speed=Math.min(GAME.topSpeed,speed+GAME.speedUp)}
+    if(c.x+2<CX+17&&c.x+10>CX+4&&y<14){mode='over';over=0;if(score>best){best=score;try{localStorage.catBest=best}catch{}}}}
+  cups=cups.filter(c=>c.x>-20)
+  const last=cups[cups.length-1];if(!last||last.x<W-10){const air=2*GAME.jump/GAME.gravity;cups.push({x:W+speed*(air*.75+Math.random()*.9)+20})}
+}
+function paint(){
+  const late=Math.min(1,score/25),sky=late<.35?['#6ec6f0','#8fd6f2','#b8e6ef']:late<.75?['#5a3d8f','#b0508f','#f08a6a']:['#120f2e','#1b1745','#2a2260']
+  sky.forEach((c,i)=>box(0,i*66,W,70,c))
+  for(let i=0;i<4;i++){const x=W-((far*.2+i*67)%(W+50));box(x+6,70+i%2*18,16,4,'w');box(x,74+i%2*18,34,5,'w');box(x+12,66+i%2*18,8,4,'w')}
+  for(let x=0;x<W;x+=2){const q=x+far*.4;box(x,166+Math.sin(q/23)*7+Math.sin(q/9)*2,2,40,late<.75?'#4fa877':'#1f1b4a')}
+  box(0,FLOOR,W,44,'B');box(0,FLOOR,W,6,'g');box(0,FLOOR,W,2,'l');for(let x=-(far%12);x<W;x+=12){box(x+3,FLOOR+6,3,2,'g');box(x+2,FLOOR+16,3,2,'b');box(x+8,FLOOR+26,3,2,'b')}
+  cups.forEach(c=>draw(CUP,c.x,FLOOR-17))
+  const up=y>0;draw(up?CAT_JUMP:CAT,CX,FLOOR-(up?12:15)-y+(!up&&mode!='over'&&(far/9|0)%2?1:0))
+  if(mode=='play')say(score,18,4,'w')
+  if(mode=='ready'){say(GAME.title,28,3,'y');say('TAP TO JUMP',56,2,'w')}
+  if(mode=='over'){say(GAME.lose,26,3,'y');say(score,50,5,'w');say('BEST '+best,84,2,'w');if(over>.45)say('TAP TO TRY AGAIN',104,2,'w')}
+}
+let was=0;function loop(t){let d=Math.min(.05,(t-was)/1000);was=t;while(d>0){step(Math.min(d,1/120));d-=1/120}paint();requestAnimationFrame(loop)}requestAnimationFrame(loop)
+</script></body></html>
