@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stop getting boring designs</title><meta name="description" content="7 things to tell Claude before it designs anything, as one prompt and a free skill.">
+<meta property="og:title" content="Stop getting boring designs"><meta property="og:description" content="7 things to tell Claude before it designs anything, as one prompt and a free skill."><meta property="og:image" content="https://lycalvin.com/paint/1.jpg"><meta property="og:url" content="https://lycalvin.com/paint/"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="/guides/style.css">
+<style>:root{--bg:#f5e9d3;--ink:#26344d;--ac:#b23a2e;--card:#fdf6e8;--ln:#26344d;--hf:Instr;--on:#fff;--r:14px;color-scheme:light}</style></head>
+<body class="Instr"><main>
+<header><h1>Stop getting boring designs</h1><p class="sub">All 7 things in one prompt, or as a skill that remembers them for you.</p></header>
+<div class="strip" tabindex="0" role="region" aria-label="The slides, swipe to read"><img src="1.jpg" width="864" height="1080" alt="Slide 1 of 10"><img src="2.jpg" width="864" height="1080" alt="Slide 2 of 10"><img src="3.jpg" width="864" height="1080" alt="Slide 3 of 10" loading="lazy"><img src="4.jpg" width="864" height="1080" alt="Slide 4 of 10" loading="lazy"><img src="5.jpg" width="864" height="1080" alt="Slide 5 of 10" loading="lazy"><img src="6.jpg" width="864" height="1080" alt="Slide 6 of 10" loading="lazy"><img src="7.jpg" width="864" height="1080" alt="Slide 7 of 10" loading="lazy"><img src="8.jpg" width="864" height="1080" alt="Slide 8 of 10" loading="lazy"><img src="9.jpg" width="864" height="1080" alt="Slide 9 of 10" loading="lazy"><img src="10.jpg" width="864" height="1080" alt="Slide 10 of 10" loading="lazy"></div>
+<div class="nav"><button data-go="-1" aria-label="Previous slide">←</button><span aria-live="polite">1 / 10</span><button data-go="1" aria-label="Next slide">→</button></div>
+<section><h2>Paste this</h2><p>Fill in the brackets first.</p>
+<div class="box"><div class="bar"><b>The whole thing</b><span><button data-copy>Copy</button></span></div><pre>Design a [page] for [who it’s for and how they feel].
+Make it feel like [a real place and year, like a seaside motel sign in 1962].
+Use these 4 colors: [from a photo you love]. Make [one] the loud one.
+No purple gradients, no three cards in a row, no emoji for icons.
+First show me 3 very different versions. Don’t build yet.</pre></div>
+<div class="box"><div class="bar"><b>After you pick one</b><span><button data-copy>Copy</button></span></div><pre>Build B. Then screenshot it, tell me the weakest part and fix only that.</pre></div>
+<p>Do that last line two or three times. It’s where most of the good stuff happens.</p></section>
+<section><h2>Or make it a habit</h2><a class="dl" href="design-direction.zip" download><span><b>design-direction</b><small>The 7 things as a skill, so you don’t have to paste them every time.</small></span><i>Save zip<small>1 KB</small></i></a><a class="dl" href="frontend-design.zip" download><span><b>frontend-design</b><small>Anthropic’s own. It makes Claude pick a direction before it starts.</small></span><i>Save zip<small>8 KB</small></i></a>
+<p>Use one or the other, not both. Frontend-design is Apache 2.0 and the zip is an unchanged copy from <a href="https://github.com/anthropics/skills">Anthropic’s GitHub</a>, license included.</p></section>
+<section><h2>What’s in design-direction</h2><div class="box mono"><div class="bar"><b>SKILL.md</b><span><button data-save="SKILL.md">Save</button><button data-copy>Copy</button></span></div><pre>---
+name: design-direction
+description: Picks a clear design direction before anything gets built. Use when the user asks for a website, landing page, app screen, poster, slides, or says a design looks boring or generic.
+---
+
+# Before you draw anything
+1. Find out who it's for and how they feel when they arrive. Ask if the user hasn't said.
+2. Agree on a real place and year it should feel like, such as a seaside motel sign in 1962. Offer three if the user has none.
+3. Pick four colors that belong to that place, or take them from a photo the user shares. Choose one to be the loud one and use it sparingly.
+
+# Then sketch
+4. Make three very different versions. Different layout, type and mood, not three color swaps. Don't build the full thing yet.
+5. Wait for the user to pick one.
+
+# Then build and fix
+6. Build the one they picked.
+7. Take a screenshot if you can. Name the weakest part and fix only that. Do this two or three times.
+
+# Never
+- Purple gradients
+- Three cards in a row
+- Emoji as icons
+- Filler text where real words should go
+</pre></div></section>
+<section><h2>Turn it on</h2><ol><li>In Claude, open <b>Settings → Capabilities</b> and switch on <b>Code execution and file creation</b>. (Newer menus call it “Create and edit files”.)</li><li>Open <a href="https://claude.ai/customize/skills/yours">your skills</a> and switch on the ones you want.</li><li>Don’t see one? Save its zip below. Then go to <a href="https://claude.ai/plugins">Plugins</a> → Add → Upload plugin. If your sidebar says Customize, it’s Customize → Skills → + → Create skill → Upload a skill.</li></ol>
+<p>Skills work on the free plan too. Don’t unzip the file before you upload it.</p></section>
+<footer><p>Made by Calvin. More like this at <a href="https://www.instagram.com/tech.withcalvin/">@tech.withcalvin</a></p><p>Not an official Anthropic page.</p></footer>
+</main><script src="/guides/page.js"></script></body></html>
