@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head><link rel="icon" href="data:,">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lychee Riot — loud fruit fizz</title>
+<meta name="description" content="Lychee Riot is a made-up fizzy drink: lychee, lime and pomegranate in a very shiny can.">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="bgs" aria-hidden="true">
+  <div class="bg b0"><i class="blinds"></i><i class="table"></i></div>
+  <div class="bg b1"><i class="blinds"></i><i class="table"></i></div>
+  <div class="bg b2"><i class="blinds"></i><i class="table"></i></div>
+  <div class="bg b3"><i class="blinds"></i><i class="table"></i></div>
+</div>
+<canvas id="c0" class="lyr blur0" aria-hidden="true"></canvas>
+<canvas id="c1" class="lyr blur1" aria-hidden="true"></canvas>
+<div id="loops" aria-hidden="true">
+  <div class="loopwrap"><div class="lp"></div></div>
+  <div class="loopwrap"><div class="lp"></div></div>
+  <div class="loopwrap"><div class="lp"></div></div>
+  <div class="loopwrap"><div class="lp"></div></div>
+</div>
+<main id="words">
+  <section class="stop s0" aria-label="Lychee Riot">
+    <h1><span class="nm" data-fit=".52" data-fitm=".78">Lychee</span><span class="wd" data-fit=".56" data-maxh=".34">Riot</span></h1>
+    <p class="sub">Pink, loud, ice cold. 330&nbsp;ml of lychee.</p>
+  </section>
+  <section class="stop s1 right" aria-label="Lime Trouble">
+    <h2><span class="nm" data-fit=".34" data-fitm=".5">Lime</span><span class="wd" data-fit=".68" data-maxh=".3">Trouble</span></h2>
+    <p class="sub">Sharp, green, a little rude. 330&nbsp;ml of lime.</p>
+  </section>
+  <section class="stop s2" aria-label="Pomegranate Panic">
+    <h2><span class="nm" data-fit=".6" data-fitm=".9">Pomegranate</span><span class="wd" data-fit=".6" data-fitm=".9" data-maxh=".3">Panic</span></h2>
+    <p class="sub">Deep red, big seeds, bigger fizz. 330&nbsp;ml.</p>
+  </section>
+  <section class="stop s3 center" aria-label="Six-pack">
+    <h2><span class="wd" data-fit=".84" data-fitm=".84" data-maxh=".17">Six cans.<br class="mb"> No chill.</span></h2>
+    <a id="go" href="#top" class="btn">Get the six-pack</a>
+  </section>
+</main>
+<canvas id="gl" aria-label="A 3D aluminium can of Lychee Riot with fruit floating around it" role="img"></canvas>
+<canvas id="c3" class="lyr blur3" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div class="brand" aria-hidden="true">LYCHEE RIOT</div>
+<footer id="foot">Made-up brand. Built with Claude and free skills. Fruit scans and HDRIs: CC0, Poly Haven. Fonts: Bowlby One, Bricolage Grotesque (OFL).</footer>
+<div id="veil"><span>Chilling…</span></div>
+<div id="scroller"></div>
+<script src="app.js"></script>
+</body>
+</html>

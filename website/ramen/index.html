@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Big Wave Ramen — slurp the sea</title>
+<meta name="description" content="Big Wave Ramen, a made-up late-night noodle bar where the sea is broth.">
+<link rel="preload" href="fonts/dela-gothic-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="dist/style.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<header class="mark">
+  <a class="logo" href="#top">Big Wave Ramen</a>
+  <span class="jp" lang="ja" aria-hidden="true">大波ラーメン</span>
+</header>
+
+<main id="top">
+  <section id="stage">
+    <div class="pin">
+      <h1 class="sr">Slurp the sea</h1>
+      <p class="cap hero" data-cap="hero" data-a="-1" data-b="0" data-c="0.07" data-d="0.15">Late-night noodle bar.<br>The sea is broth.</p>
+      <p class="cap dive" data-cap data-a="0.16" data-b="0.3" data-c="0.42" data-d="0.56">Hold your breath.</p>
+      <p class="cap land" data-cap data-a="0.74" data-b="0.88" data-c="0.93" data-d="0.985">Every bowl, a big wave.</p>
+      <span class="cue" aria-hidden="true" data-cap data-a="-1" data-b="0" data-c="0.03" data-d="0.09">Scroll</span>
+    </div>
+  </section>
+
+  <section id="menu">
+    <div class="print">
+      <div class="title-cart" lang="ja" aria-hidden="true"><span>大波</span><span>ラーメン</span></div>
+      <div class="body">
+        <h2>Three bowls.<br>That is the whole sea.</h2>
+        <ol class="bowls">
+          <li class="bowl b1">
+            <img id="art-tonkotsu" alt="Woodblock-style bowl of tonkotsu ramen with chashu and a soft egg" width="360" height="320">
+            <div class="cart" lang="ja"><span class="seal" aria-hidden="true">麺</span><span class="kanji">豚骨</span></div>
+            <div class="txt"><h3>Great Wave Tonkotsu</h3><p>Milky pork-bone broth, thin noodles, two slices of chashu, one soft egg.</p></div>
+          </li>
+          <li class="bowl b2">
+            <img id="art-shoyu" alt="Woodblock-style bowl of shoyu ramen with nori and narutomaki" width="360" height="320">
+            <div class="cart" lang="ja"><span class="seal" aria-hidden="true">麺</span><span class="kanji">醤油</span></div>
+            <div class="txt"><h3>Foam Shoyu</h3><p>Clear soy broth, nori sail, narutomaki, menma. Light enough for a second bowl.</p></div>
+          </li>
+          <li class="bowl b3">
+            <img id="art-miso" alt="Woodblock-style bowl of miso ramen with corn and butter" width="360" height="320">
+            <div class="cart" lang="ja"><span class="seal" aria-hidden="true">麺</span><span class="kanji">味噌</span></div>
+            <div class="txt"><h3>Undertow Miso</h3><p>Toasted miso, corn, a square of butter, a soft egg. It pulls you back in.</p></div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="hours">
+    <div class="hin">
+      <h2>Open when the city sleeps.</h2>
+      <dl class="hrs">
+        <div><dt>Tuesday to Sunday</dt><dd>6 PM – 3 AM</dd></div>
+        <div><dt>Monday</dt><dd>The tide rests.</dd></div>
+      </dl>
+      <button id="order-btn" class="btn" type="button">Order a bowl</button>
+    </div>
+    <footer>
+      <p>Made-up brand. Built with Claude and free skills.</p>
+      <p>Art: Hokusai, <i>The Great Wave off Kanagawa</i>, The Met, public domain.</p>
+    </footer>
+  </section>
+</main>
+
+<div id="scrim" aria-hidden="true"></div>
+<div id="order" class="t-modal" role="dialog" aria-modal="true" aria-labelledby="order-h">
+  <h2 id="order-h">Which bowl?</h2>
+  <div class="opts">
+    <button type="button" data-bowl="Great Wave Tonkotsu" aria-pressed="false"><span lang="ja">豚骨</span> Great Wave Tonkotsu</button>
+    <button type="button" data-bowl="Foam Shoyu" aria-pressed="false"><span lang="ja">醤油</span> Foam Shoyu</button>
+    <button type="button" data-bowl="Undertow Miso" aria-pressed="false"><span lang="ja">味噌</span> Undertow Miso</button>
+  </div>
+  <p class="done" aria-live="polite">Pick one. Nothing is really ordered.</p>
+  <button type="button" class="btn small" data-close>Close</button>
+</div>
+<script src="dist/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head><link rel="icon" href="data:,">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>After Dark, the museum that opens at night</title>
+<meta name="description" content="A made-up natural history museum that opens after dark. A Triceratops who hears you.">
+<meta name="theme-color" content="#050403">
+<link rel="preload" href="fonts/bigshoulders.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="grade" aria-hidden="true"></div>
+<div id="glow" aria-hidden="true"></div>
+<div id="grain" aria-hidden="true"></div>
+
+<header id="bar">
+  <a class="mark" href="#">After Dark</a>
+  <a class="tix" href="#tickets">Tickets</a>
+</header>
+
+<h1 class="sr">He hears you. After Dark, a natural history museum that opens at night.</h1>
+
+<div id="track"></div>
+
+<p class="hint" id="hint"><span class="hint-m">Move the light. He is listening.</span><span class="hint-t">Drag the light. He is listening.</span></p>
+
+<section class="line l2" id="l2" aria-label="Second line">
+  <p>Sixty-six million years in the dark.</p>
+</section>
+<section class="line l3" id="l3" aria-label="Third line">
+  <p>Count his ribs. He has counted yours.</p>
+</section>
+<section class="line l4" id="tickets" aria-label="Tickets">
+  <p class="when">Open Fridays, 9&nbsp;pm until he falls asleep.</p>
+  <a class="btn" href="#tickets"><span>Book a flashlight</span></a>
+</section>
+
+<footer id="foot">Made-up brand. Built with Claude and free skills. Triceratops skeleton: Smithsonian Institution, CC0.</footer>
+
+<noscript><p style="position:fixed;inset:auto 1rem 1rem;color:#d9c7a5">This page needs WebGL to wake the Triceratops.</p></noscript>
+<script type="module" src="main.js"></script>
+</body>
+</html>

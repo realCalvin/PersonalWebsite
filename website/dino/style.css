@@ -1,0 +1,33 @@
+@font-face{font-family:"Big Shoulders Display";src:url(fonts/bigshoulders.woff2) format("woff2");font-weight:100 900;font-display:block}
+@font-face{font-family:"Instrument Sans";src:url(fonts/instrument.woff2) format("woff2");font-weight:400 700;font-stretch:75% 100%;font-display:swap}
+:root{--bone:#e6d5b1;--ember:#ff9a3c;--ink:#050403;--dim:#8d7c5e}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--ink);color:var(--bone);-webkit-text-size-adjust:100%}
+body{font-family:"Instrument Sans",system-ui,sans-serif;background:var(--ink);overflow-x:hidden;cursor:none}
+::selection{background:var(--ember);color:var(--ink)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#gl{position:fixed;inset:0;width:100%;height:100%;display:block;z-index:0}
+#grade{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(120% 90% at 50% 45%,transparent 45%,rgba(2,1,0,.78) 100%)}
+#glow{position:fixed;left:0;top:0;width:46vmax;height:46vmax;margin:-23vmax 0 0 -23vmax;z-index:2;pointer-events:none;mix-blend-mode:screen;will-change:transform;
+ background:radial-gradient(closest-side,rgba(255,170,80,.34),rgba(255,120,30,.12) 38%,transparent 72%)}
+#grain{position:fixed;inset:-50%;z-index:3;pointer-events:none;opacity:.10;mix-blend-mode:overlay;background-size:220px}
+#bar{position:fixed;left:0;right:0;top:0;z-index:6;display:flex;justify-content:space-between;align-items:baseline;padding:clamp(14px,2.4vw,28px) clamp(16px,3vw,40px)}
+.mark{font:900 clamp(1.3rem,2.4vw,1.9rem)/1 "Big Shoulders Display",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--bone);text-decoration:none}
+.tix{font-size:.95rem;font-weight:600;letter-spacing:.02em;color:var(--bone);text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:1px;text-decoration-color:rgba(230,213,177,.5);cursor:pointer}
+.tix:hover,.tix:focus-visible{color:var(--ember);text-decoration-color:var(--ember);outline:none}
+#track{height:560vh;pointer-events:none}
+.hint{position:fixed;left:clamp(16px,3vw,40px);bottom:clamp(18px,3vw,36px);z-index:6;font-size:clamp(.95rem,1.3vw,1.15rem);color:var(--bone);max-width:22ch;line-height:1.35;text-shadow:0 2px 12px #000}
+.hint-t{display:none}
+@media (hover:none){.hint-m{display:none}.hint-t{display:inline}body{cursor:auto}}
+.line{position:fixed;z-index:5;pointer-events:none;opacity:0;will-change:transform,opacity,filter}
+.line p{font:900 clamp(3rem,7.4vw,7rem)/.86 "Big Shoulders Display",sans-serif;text-transform:uppercase;letter-spacing:-.012em;text-wrap:balance;color:var(--bone);text-shadow:0 4px 40px rgba(0,0,0,.85),0 1px 0 rgba(0,0,0,.6)}
+.l2{left:clamp(16px,4vw,64px);top:50%;translate:0 -50%;max-width:min(44vw,36rem)}
+.l3{right:clamp(16px,4vw,64px);top:clamp(90px,16vh,170px);width:min(40vw,34rem);text-align:right}
+.l4{left:0;right:0;top:clamp(64px,10vh,110px);display:flex;flex-direction:column;align-items:center;gap:clamp(18px,3vh,32px);text-align:center;padding:0 16px}
+.l4 .when{font-size:clamp(3rem,8.6vw,8rem);max-width:13ch}
+.btn{pointer-events:auto;display:inline-block;background:var(--bone);color:var(--ink);text-decoration:none;font:800 clamp(1.1rem,1.6vw,1.4rem)/1 "Instrument Sans",sans-serif;letter-spacing:.01em;padding:1.05em 1.9em;position:relative;cursor:pointer;transition:background .25s cubic-bezier(.16,1,.3,1),box-shadow .35s cubic-bezier(.16,1,.3,1),transform .25s cubic-bezier(.16,1,.3,1)}
+.btn:hover,.btn:focus-visible{background:#ffd9a0;box-shadow:0 0 0 1px #ffd9a0,0 10px 60px 6px rgba(255,140,40,.55);transform:translateY(-2px);outline:none}
+.btn:active{transform:translateY(1px)}
+#foot{position:fixed;right:clamp(14px,3vw,40px);bottom:clamp(10px,1.6vw,18px);z-index:6;font-size:.72rem;color:#e3d8bb;max-width:58ch;text-align:right;line-height:1.35;text-shadow:0 1px 8px #000}
+@media (max-width:700px){#foot{left:14px;right:14px;text-align:left;font-size:.66rem;bottom:8px}.hint{bottom:34px}.l2{bottom:70px}}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
