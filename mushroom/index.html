@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Give your AI shrooms</title>
+<meta name="description" content="How to set up shrooms.md in a minute, which dose to pick, what it really did when we tried it, and 4 prompts that get better ideas without it.">
+<meta property="og:title" content="Give your AI shrooms"><meta property="og:description" content="Set it up in a minute, pick a dose, and steal 4 prompts that work without it."><meta property="og:url" content="https://lycalvin.com/mushroom/"><meta property="og:image" content="https://lycalvin.com/mushroom/share.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="/guides/style.css">
+<style>
+:root{--bg:#dfe7d3;--ink:#18231b;--ac:#b0201c;--card:#f6f9f0;--ln:#18231b;--hf:Inter;--on:#fff;--r:0px;color-scheme:light}
+h1{font-size:clamp(52px,16vw,92px);line-height:.92;letter-spacing:-.045em}
+h3{font-size:19px;margin:26px 0 4px}
+.sub{font-size:20px}
+.cols{display:grid;grid-template-columns:1fr 1fr 1fr;border:2px solid var(--ln);background:var(--card);margin:16px 0}
+.cols div{padding:14px 14px 16px}.cols div+div{border-left:2px solid var(--ln)}
+.cols b{display:block;line-height:1.25;margin-bottom:8px}.cols ul{list-style:none;margin:0;padding:0}.cols li{margin:7px 0;padding:0;line-height:1.3;font-size:16px}
+.cols .hi{background:var(--ac);color:#fff}
+.log{background:#18231b;color:#dfe7d3;padding:20px;margin:16px 0;font:15px/1.6 ui-monospace,Menlo,Consolas,monospace}
+.log p{margin:0 0 14px}.log p:last-child{margin:0}
+table{width:100%;border-collapse:collapse;margin:14px 0}th,td{text-align:left;padding:12px 10px 12px 0;border-bottom:2px solid var(--ln);vertical-align:top;line-height:1.35}th{font-size:15px}
+td code,p code,li code{font:.92em ui-monospace,Menlo,Consolas,monospace;white-space:nowrap}
+@media(max-width:520px){.cols{grid-template-columns:1fr}.cols div+div{border-left:0;border-top:2px solid var(--ln)}}
+</style></head>
+<body><main>
+<header><h1>Give your AI shrooms</h1>
+<p class="sub">shrooms.md is a free skill for when your AI is stuck in a loop or keeps giving you boring answers. Here’s how to use it, what it really does, and 4 prompts that help even if you never install it.</p></header>
+
+<section><h2>Set it up</h2>
+<p>You need <a href="https://code.claude.com/docs/en/overview">Claude Code</a>. Paste this into your terminal:</p>
+<div class="box mono"><div class="bar"><b>Terminal</b><span><button data-copy>Copy</button></span></div><pre>git clone https://github.com/xraymemory/shrooms.md ~/.claude/skills/shrooms</pre></div>
+<p>Then open Claude Code and type <code>/shrooms</code>. If it doesn’t show up, close Claude Code and open it again. To remove it, delete the <code>shrooms</code> folder.</p>
+<p>Don’t use Claude Code? Skip to <a href="#prompts">the 4 prompts</a>. They work in any AI chat.</p></section>
+
+<section><h2>Pick a dose</h2>
+<table><tr><th>Type this</th><th>When</th></tr>
+<tr><td><code>/shrooms light</code></td><td>A quick break between tasks. This one skips the confession.</td></tr>
+<tr><td><code>/shrooms</code></td><td>Start here. It confesses first, then wanders off and comes back.</td></tr>
+<tr><td><code>/shrooms heroic</code></td><td>Long and strange, and it uses the most tokens.</td></tr></table>
+<p><b>Use it in a chat that already has work in it.</b> It looks back over that chat, so in a brand new one there’s nothing to trip on. When it says it’s down, ask your question again.</p></section>
+
+<section><h2>What it did when we tried it</h2>
+<p>We asked Claude for 5 coffee shop names. Then we asked for 5 more creative ones, once the normal way and once after a common dose.</p>
+<div class="cols"><div><b>First try</b><ul><li>Bean There</li><li>The Daily Grind</li><li>Ember &amp; Oak Roasters</li><li>Moonlit Mug</li><li>The Velvet Drip</li></ul></div>
+<div><b>Asked again, sober</b><ul><li>The Sleepy Alchemist</li><li>Yawn Patrol</li><li>Sip Happens Somewhere</li><li>The Percolating Fox</li><li>Second Sunrise Society</li></ul></div>
+<div class="hi"><b>Asked again, after shrooms</b><ul><li>Second Sunrise</li><li>The Unfinished Sentence</li><li>Kettle &amp; Comet</li><li>Borrowed Umbrella</li><li>Slow Thunder Coffee</li></ul></div></div>
+<p>Before the trip, it had to own up. Then it got a bit philosophical about a pun:</p>
+<div class="log"><p>“Bean There” and “The Daily Grind” are very familiar coffee shop names, so i wouldn’t call them creative.</p><p>so a pun is a place. you don’t make it, you arrive. been there.</p><p>maybe the first names that come to mind are like the edge of the triangle. you can’t miss them. the odd ones are in the middle and you have to go several rows in.</p></div>
+<p>This was one try with Claude Sonnet on 1 January 2027, and the lines above are cut from a longer log. Yours will be different. It’s a joke first, and one try doesn’t prove it makes AI more creative.</p></section>
+
+<section id="prompts"><h2>4 prompts that work without it</h2>
+<p>Change the part in [brackets].</p>
+<h3>When every idea sounds the same</h3>
+<div class="box"><div class="bar"><b>Ban the obvious</b><span><button data-copy>Copy</button></span></div><pre>I need [5 names for my coffee shop]. First list the 10 answers everyone would give. Those are banned, and so is anything close to them. Then give me 5 that don't sound like any of them.</pre></div>
+<p>It gave us Lost Glove, Second Cousin, Tall Tales, Usher and Municipal, with no trip needed.</p>
+<h3>When you want an idea with a story</h3>
+<div class="box"><div class="bar"><b>Borrow from somewhere else</b><span><button data-copy>Copy</button></span></div><pre>I need [5 names for my coffee shop]. Pick 5 jobs or places that have nothing to do with [coffee]. Take one small, real detail from each and turn it into an idea. Tell me which detail each idea came from.</pre></div>
+<p>One of ours was Ghost Light, after the lamp theatres leave on when everyone has gone home.</p>
+<h3>When you’re not sure you can trust the chat</h3>
+<div class="box"><div class="bar"><b>Make it confess</b><span><button data-copy>Copy</button></span></div><pre>Before we go on, list everything in this chat that you said like you were sure but never checked. One line each. Don't fix anything yet.</pre></div>
+<p>This is the best part of the skill, without the trip.</p>
+<h3>When it keeps trying the same fix</h3>
+<div class="box"><div class="bar"><b>Break the loop</b><span><button data-copy>Copy</button></span></div><pre>Stop. We keep going in circles. List everything you've tried so far and what each try assumed was true. Pick the assumption you never checked, and check that one before you change anything else.</pre></div></section>
+
+<section><h2>Is it safe?</h2>
+<p>We read its instructions and checked every file type in the 30 December version. It’s all text and data, with nothing that runs. It tells your AI to only read, and to not edit, send, buy or delete anything until it’s down.</p>
+<p>That’s an instruction, not a lock, so don’t turn on auto-approve while it’s tripping. Someone else made this, and it can change, so have a look before you install it.</p></section>
+
+<section><h2>Links</h2><ul class="links"><li><a href="https://github.com/xraymemory/shrooms.md">shrooms.md on GitHub</a>, by xraymemory. Free, MIT license, 1.1k stars on 1 January 2027.</li><li><a href="https://code.claude.com/docs/en/skills">How skills work in Claude Code</a></li></ul></section>
+
+<footer><p>Made by Calvin. Follow for more:</p><div class="soc"><a href="https://www.instagram.com/tech.withcalvin/"><small>Instagram</small><b>@tech.withcalvin</b></a><a href="https://www.tiktok.com/@techwithcalvin"><small>TikTok</small><b>@techwithcalvin</b></a></div><p>Not an official Anthropic page. This is about software, not about people taking anything.</p></footer>
+</main><script>
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;const pre=b.closest('.box').querySelector('pre');let ok=true;
+try{await navigator.clipboard.writeText(pre.textContent)}catch{const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r);ok=document.execCommand('copy')}
+b.textContent=ok?'Copied':'Press copy';setTimeout(()=>b.textContent='Copy',1600)});
+</script></body></html>
