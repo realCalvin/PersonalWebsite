@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Turn a drawing into clay</title>
+<meta name="description" content="Bring a drawing to life on your phone for free, or get Claude to make any clay scene you can describe. With prompts to copy and what went wrong when we tried them.">
+<meta property="og:title" content="Turn a drawing into clay"><meta property="og:description" content="Free on your phone, or any scene you want with Claude. Prompts to copy included."><meta property="og:url" content="https://lycalvin.com/clay/"><meta property="og:image" content="https://lycalvin.com/clay/share.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="/guides/style.css">
+<style>
+@font-face{font-family:Bagel;src:url(bagel.woff2) format("woff2");font-display:swap}
+:root{--bg:#9bdaf0;--ink:#2b1d45;--ac:#4f2bb8;--card:#fffdf6;--ln:#2b1d45;--hf:Bagel;--on:#fff;--r:22px;color-scheme:light}
+body{overflow-x:clip}main{padding-bottom:0}
+h1,h2{font-weight:400;letter-spacing:0;color:var(--ink)}
+h1{font-size:clamp(44px,13vw,76px);line-height:1;text-align:center}h1 picture,h1 img{display:block;width:100%;height:auto}h1 picture{margin:6px 0 0}
+h2{font-size:clamp(34px,9vw,44px);line-height:1.05}h3{font-size:20px;line-height:1.25;margin:34px 0 6px}
+.sub{font-size:20px;text-align:center;margin:10px 0 20px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.box,.dl{border:0}button{border:0;border-radius:99px}
+.dl{padding:18px 20px}.go i{white-space:nowrap}
+.m{display:block;height:auto}
+/* each part is a hill, with someone standing on it */
+.hill{position:relative;margin:150px calc(50% - 50vw) 0;padding:26px max(20px,calc(50vw - 300px)) 76px;background:var(--c)}
+.hill:before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - 1px);height:52px;background:var(--c);border-radius:50%/100% 100% 0 0;z-index:0}
+.hill>*{position:relative;z-index:1}
+.hill>.who{position:absolute;bottom:calc(100% + 24px);margin:0;right:max(28px,calc(50vw - 290px));z-index:1}
+.hill>.who.mid{right:50%;transform:translateX(50%);bottom:calc(100% + 38px)}
+.hill>.who.left{right:auto;left:max(28px,calc(50vw - 290px))}
+.crew{display:flex;align-items:flex-end;justify-content:center;gap:4%;margin:26px 0 -116px;position:relative;z-index:2}.crew picture{display:block;min-width:0}.crew .m{width:100%}
+.crew>:nth-child(1){width:37%}.crew>:nth-child(2){width:31%}.crew>:nth-child(3){width:17%}
+.show{display:grid;grid-template-columns:repeat(var(--n,3),1fr);gap:10px;margin:16px 0}.show figure{margin:0}.show{align-items:end}.show img,.show video{display:block;width:100%;height:auto;aspect-ratio:var(--a,9/16);object-fit:cover;border-radius:18px;background:#fff6}.show figcaption{font-size:15px;line-height:1.3;margin-top:7px;min-height:2.6em}
+.fix{padding:0;list-style:none}.fix li{background:var(--card);border-radius:var(--r);padding:14px 18px;margin:10px 0}.fix b{display:block}
+p code,li code{font:.9em ui-monospace,Menlo,Consolas,monospace;background:#fff8;border-radius:6px;padding:2px 5px}
+footer{margin:0!important;padding:0!important;border:0!important}
+@media(min-width:900px){.hill{margin-top:190px}.hill:before{height:90px}.hill>.who{bottom:calc(100% + 40px)}.hill>.who.mid{bottom:calc(100% + 64px)}.crew{margin-bottom:-136px}}
+</style></head>
+<body><main>
+<header><h1>Turn a drawing into<picture><source media="(prefers-reduced-motion:reduce)" srcset="clay.webp"><img src="clay-move.webp" alt="clay" width="777" height="307"></picture></h1>
+<p class="sub">You can do it on your phone in a minute, for free. Or ask Claude for any clay scene you can describe. Here’s how to do both.</p>
+<div class="crew" role="img" aria-label="A clay cat with three legs, a clay bunny with a sparkler and a clay chick in a hat"><picture><source media="(prefers-reduced-motion:reduce)" srcset="cat.webp"><img class="m" src="walk-move.webp" alt="" width="383" height="322"></picture><picture><source media="(prefers-reduced-motion:reduce)" srcset="bunny.webp"><img class="m" src="bunny-move.webp" alt="" width="327" height="421"></picture><picture><source media="(prefers-reduced-motion:reduce)" srcset="chick.webp"><img class="m" src="chick-move.webp" alt="" width="257" height="349"></picture></div></header>
+
+<section class="hill" style="--c:#ffd44f"><h2>On your phone</h2>
+<p>No account, no app and nothing to install. The page says your photo isn’t uploaded.</p>
+<a class="dl go" href="https://fournarin.github.io/claymation/"><span><b>Open the clay page</b><small>fournarin.github.io/claymation</small></span><i>Open</i></a>
+<ol><li>Tap <b>Photo</b> and take a picture of a drawing. No drawing? Tap <b>Draw one</b> and use your finger.</li>
+<li>Wait a few seconds for it to stand up. Add bits with <b>Draw</b> and <b>Stickers</b>.</li>
+<li>Tap <b>Make a film</b>, pick a scene, then choose <b>Vertical 9:16</b> if it’s for Reels or TikTok.</li>
+<li>Tap <b>Save the film</b>.</li></ol>
+<div class="show" style="--a:540/1100"><figure><img src="drawing.jpg" alt="A child’s marker drawing of a green character with its arms out" width="540" height="614" loading="lazy" style="aspect-ratio:auto"><figcaption>The drawing</figcaption></figure><figure><img src="phone.jpg" alt="The same character as clay on the phone page" width="540" height="1170" loading="lazy"><figcaption>About 6 seconds later</figcaption></figure><figure><img src="film.jpg" alt="The finished film with the word HELLO in clay letters" width="540" height="1170" loading="lazy"><figcaption>The film, with words</figcaption></figure></div>
+<h3>Get a better one first time</h3>
+<ul><li>Use thick, dark lines. Pale crayon often gets lost.</li><li>Draw one big character, not lots of small things.</li><li>Hold the phone right above the paper, in good light, with no shadow on it.</li></ul>
+<p>The maker says about 80 of the last 100 drawings they tried came out well, so if yours looks odd, take the photo again.</p></section>
+
+<section class="hill" style="--c:#ffb0c8"><img class="m who" src="cake.webp" alt="" width="104" height="116" loading="lazy"><h2>Any scene, with Claude</h2>
+<p>This way takes longer, but you can ask for anything: a birthday card, a logo, a frog in the rain. Claude builds the scene in code, so you can keep changing it. You need a computer with <a href="https://code.claude.com/docs/en/overview">Claude Code</a>, <a href="https://nodejs.org/">Node</a> 22.20 or newer, and ffmpeg for videos.</p>
+<h3>1. Install it</h3><p>Open a terminal in the folder you want to work in and paste this:</p>
+<div class="box mono"><div class="bar"><b>Terminal</b><span><button data-copy>Copy</button></span></div><pre>npx skills add fournarin/claymation</pre></div>
+<h3>2. Get Claude to check it</h3><p>Open Claude Code in the same folder and send this. It saves you from finding out halfway through that something’s missing.</p>
+<div class="box"><div class="bar"><b>Check my setup</b><span><button data-copy>Copy</button></span></div><pre>Check that I have Node 22.20 or newer and ffmpeg. If one is missing, tell me how to install it. Then run npm install inside the claymation skill's folder, and make one small still picture of a clay ball to prove it works.</pre></div>
+<h3>3. Ask for something</h3><p>Our drawing took about 5 minutes. The maker’s own tests took 3 to 21.</p></section>
+
+<section class="hill" id="prompts" style="--c:#a6e3bd"><picture class="who left"><source media="(prefers-reduced-motion:reduce)" srcset="sprout.webp"><img class="m" src="sprout-move.webp" alt="" width="112" height="125" loading="lazy"></picture><h2>Prompts to copy</h2>
+<p>Change the parts in [brackets].</p>
+<h3>Bring a drawing to life</h3><p>Drop the photo into the chat with this.</p>
+<div class="box"><div class="bar"><b>Drawing to clay</b><span><button data-copy>Copy</button></span></div><pre>Here's a photo of a drawing. Make this character in clay. Keep its colors, its weird proportions and [the sprout on its head, the belt and the black fingertips]. Have it wake up, look around and wave, with the waving arm out to the side where I can see it. 4 seconds, vertical for Reels. Make it big, and keep it in the middle of the screen.</pre></div>
+<div class="show" style="--n:2"><figure><img src="drawing.jpg" alt="The same marker drawing" width="540" height="614" loading="lazy" style="aspect-ratio:auto"><figcaption>What we gave it</figcaption></figure><figure><video src="sprout.mp4" poster="sprout-poster.jpg" muted loop playsinline preload="none" aria-label="The drawing as a clay character, waving"></video><figcaption>What we got, after 2 rounds of fixes</figcaption></figure></div>
+<p>The first try was tiny and its waving arm went behind its head. That’s why the prompt now asks for it big, with the arm out to the side. Name the details you care about, or they can get lost.</p>
+<h3>Make a birthday card</h3>
+<div class="box"><div class="bar"><b>Birthday card</b><span><button data-copy>Copy</button></span></div><pre>Make a 4 second vertical clay birthday card. A small cake with one candle, and the name [MAYA] in chunky clay letters behind it. Every letter has to be easy to read, so put the cake lower and in front, not covering the name. The letters hop one at a time. Warm light.</pre></div>
+<h3>Change one thing</h3><p>You don’t have to start again. Name the one thing you want different.</p>
+<div class="box"><div class="bar"><b>Small change</b><span><button data-copy>Copy</button></span></div><pre>Make the [cake mint green]. Don't change anything else.</pre></div>
+<div class="show" style="--n:2"><figure><video src="card.mp4" poster="card.jpg" muted loop playsinline preload="none" aria-label="A clay birthday card with a pink cake and the name Maya"></video><figcaption>The card, after 2 rounds of fixes</figcaption></figure><figure><img src="mint.jpg" alt="The same card with a green cake" width="540" height="960" loading="lazy"><figcaption>Only the cake changed</figcaption></figure></div>
+<h3>Make a sticker</h3><p>It can leave out the background, which is how we made the clay friends on this page.</p>
+<div class="box"><div class="bar"><b>Sticker</b><span><button data-copy>Copy</button></span></div><pre>Now make just the [cake] as a moving sticker with nothing behind it. A 2 second loop, saved as a WebP 440 pixels wide.</pre></div>
+<p>The maker has <a href="https://github.com/fournarin/claymation/blob/main/docs/prompts.md">eight more prompts</a>, including a frog in the rain, a cabin at night and a cup of tea.</p></section>
+
+<section class="hill" style="--c:#cdbcf7"><img class="m who" src="cat.webp" alt="" width="132" height="115" loading="lazy"><h2>If it goes wrong</h2>
+<ul class="fix"><li><b>It looks lumpy or a bit ugly</b>Say what’s wrong in plain words, like “the eyes are too far apart” or “make the head rounder”. Our cat took a few goes too.</li>
+<li><b>Something is hidden or cut off</b>Say what has to be visible, and where it should be.</li>
+<li><b>“Could not locate the bindings file”</b>This can happen with npm 12. In the skill’s folder, run <code>npm install-scripts approve gl</code> and then <code>npm rebuild gl</code>.</li>
+<li><b>There’s no sound</b>It only makes the picture. Add music when you post it.</li>
+<li><b>The background won’t go away in a video</b>An MP4 can’t be see-through. Ask for a WebP.</li>
+<li><b>The app’s buttons cover it</b>Ask for your character in the middle, away from the top and bottom.</li></ul></section>
+
+<section class="hill" style="--c:#ffb27d"><img class="m who left" src="chick.webp" alt="" width="84" height="106" loading="lazy"><h2>Is it safe?</h2>
+<p>The code is open and has 2,300 stars on GitHub. We looked through the part that makes the pictures. It works on your own computer and runs ffmpeg, and we didn’t find it sending your pictures anywhere.</p>
+<p>It does run code on your computer, and someone else can update it, so have a look before you install it. A photo you give Claude goes to Claude, like anything else you put in the chat. The phone page is the better choice for a drawing you want to keep private.</p>
+<h3>Links</h3><ul class="links"><li><a href="https://github.com/fournarin/claymation">claymation on GitHub</a>, by fournarin. Free, MIT license.</li><li><a href="https://fournarin.github.io/claymation/made/">Things other people made</a></li></ul>
+<footer style="margin-top:36px!important"><p>Made by Calvin. Follow for more:</p><div class="soc"><a href="https://www.instagram.com/tech.withcalvin/"><small>Instagram</small><b>@tech.withcalvin</b></a><a href="https://www.tiktok.com/@techwithcalvin"><small>TikTok</small><b>@techwithcalvin</b></a></div><p>The clay friends here were made with this skill. The green drawing is from Meta’s Amateur Drawings Dataset, MIT license, © Meta. We don’t work with the maker or with Meta.</p></footer></section>
+</main><script>
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;const pre=b.closest('.box').querySelector('pre');let ok=true;
+try{await navigator.clipboard.writeText(pre.textContent)}catch{const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r);ok=document.execCommand('copy')}
+b.textContent=ok?'Copied':'Press copy';setTimeout(()=>b.textContent='Copy',1600)});
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;document.querySelectorAll('video').forEach(v=>{if(still){v.controls=true;return}new IntersectionObserver(([e])=>e.isIntersecting?v.play().catch(()=>{v.controls=true}):v.pause(),{threshold:.3}).observe(v)});
+</script></body></html>
